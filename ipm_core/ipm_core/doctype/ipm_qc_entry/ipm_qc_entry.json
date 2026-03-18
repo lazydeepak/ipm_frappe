@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-17 00:02:45.527777",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "qc_date",
+  "production_entry",
+  "machine",
+  "ipm_part",
+  "item",
+  "checked_qty",
+  "pass_qty",
+  "fail_qty",
+  "status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "qc_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "QC Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "production_entry",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Production Entry",
+   "options": "IPM Production Entry",
+   "reqd": 1
+  },
+  {
+   "fieldname": "machine",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Machine",
+   "options": "IPM Machine"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "default": "0",
+   "fieldname": "checked_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Checked Qty"
+  },
+  {
+   "default": "0",
+   "fieldname": "pass_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Pass Qty"
+  },
+  {
+   "default": "0",
+   "fieldname": "fail_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Fail Qty"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nPending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "ipm_part",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "IPM Part",
+   "options": "IPM Part"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-17 00:25:33.709825",
+ "modified_by": "Administrator",
+ "module": "IPM Core",
+ "name": "IPM QC Entry",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

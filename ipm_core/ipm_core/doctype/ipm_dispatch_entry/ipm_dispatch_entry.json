@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-17 00:03:50.341175",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "dispatch_date",
+  "ipm_part",
+  "item",
+  "qc_entry",
+  "dispatch_qty",
+  "destination",
+  "dispatch_type",
+  "status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "dispatch_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Dispatch Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "qc_entry",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "QC Entry",
+   "options": "IPM QC Entry"
+  },
+  {
+   "default": "0",
+   "fieldname": "dispatch_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Dispatch Qty",
+   "reqd": 1
+  },
+  {
+   "fieldname": "destination",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Destination"
+  },
+  {
+   "default": "Customer",
+   "fieldname": "dispatch_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Dispatch Type",
+   "options": "Internal\nCustomer\nThird Party\nOther"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nReady\nDispatched\nCancelled"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "ipm_part",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "IPM Part",
+   "options": "IPM Part"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-17 00:26:33.571339",
+ "modified_by": "Administrator",
+ "module": "IPM Core",
+ "name": "IPM Dispatch Entry",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

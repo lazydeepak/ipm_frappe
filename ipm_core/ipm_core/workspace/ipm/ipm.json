@@ -1,0 +1,104 @@
+{
+ "charts": [
+  {
+   "chart_name": "Coverage by Part",
+   "label": "Coverage by Part"
+  },
+  {
+   "chart_name": "Net Gap by Part",
+   "label": "Net Gap by Part"
+  }
+ ],
+ "content": "[{\"id\":\"aXePVLs530\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h1\\\" style=\\\"\\\">IPM Planning Dashboard</span>\",\"col\":12}},{\"id\":\"Znvq_yWccu\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Coverage by Part\",\"col\":6}},{\"id\":\"iaIymHj6Jd\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Net Gap by Part\",\"col\":6}},{\"id\":\"header_masters\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Masters</span>\",\"col\":12}},{\"id\":\"sc_machine\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Machine\",\"col\":4}},{\"id\":\"sc_part\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Part\",\"col\":4}},{\"id\":\"sc_map\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Part Machine Map\",\"col\":4}},{\"id\":\"header_demand\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Demand</span>\",\"col\":12}},{\"id\":\"sc_pre_order\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Pre Order\",\"col\":4}},{\"id\":\"sc_daily_order\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Daily Order\",\"col\":4}},{\"id\":\"header_planning\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Planning</span>\",\"col\":12}},{\"id\":\"sc_plan\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Production Plan\",\"col\":4}},{\"id\":\"sc_rolling\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Rolling Coverage\",\"col\":4}},{\"id\":\"header_execution\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Execution</span>\",\"col\":12}},{\"id\":\"sc_entry\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Production Entry\",\"col\":4}},{\"id\":\"header_quality\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Quality</span>\",\"col\":12}},{\"id\":\"sc_qc_plan\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM QC Plan\",\"col\":4}},{\"id\":\"sc_qc\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM QC Entry\",\"col\":4}},{\"id\":\"header_dispatch\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Dispatch</span>\",\"col\":12}},{\"id\":\"sc_dispatch\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IPM Dispatch Entry\",\"col\":4}}]",
+ "creation": "2026-03-17 00:05:01.897067",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "industry",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "IPM",
+ "links": [],
+ "modified": "2026-03-17 23:46:13.671428",
+ "modified_by": "lazydeepak@gmail.com",
+ "module": "IPM Core",
+ "name": "IPM",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "doc_view": "",
+   "label": "IPM Machine",
+   "link_to": "IPM Machine",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Part",
+   "link_to": "IPM Part",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Part Machine Map",
+   "link_to": "IPM Part Machine Map",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Pre Order",
+   "link_to": "IPM Pre Order",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Daily Order",
+   "link_to": "IPM Daily Order",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Production Plan",
+   "link_to": "IPM Production Plan",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Rolling Coverage",
+   "link_to": "IPM Rolling Coverage",
+   "report_ref_doctype": "IPM Part",
+   "type": "Report"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Production Entry",
+   "link_to": "IPM Production Entry",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM QC Plan",
+   "link_to": "IPM QC Plan",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM QC Entry",
+   "link_to": "IPM QC Entry",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "IPM Dispatch Entry",
+   "link_to": "IPM Dispatch Entry",
+   "type": "DocType"
+  }
+ ],
+ "title": "IPM"
+}
